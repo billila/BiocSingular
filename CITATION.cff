@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "This is a fork of the Bioconductor package BiocSingular that adds an ARPACK-based SVD backend. If you use it, please cite this software and the original BiocSingular package listed under references."
+type: software
+title: "BiocSingular with ARPACK support (fork)"
+version: 1.21.4
+license: GPL-3.0-only
+repository-code: "https://github.com/billila/BiocSingular"
+keywords:
+  - singular value decomposition
+  - ARPACK
+  - Bioconductor
+authors:
+  - given-names: Ilaria
+    family-names: Billato
+    orcid: "https://orcid.org/0000-0002-3335-3254"
+    affiliation: "Department of Biology, University of Padova"
+  - given-names: Aaron
+    family-names: Lun
+    orcid: "https://orcid.org/0000-0002-3564-4813"
+references:
+  - type: software
+    title: "BiocSingular: Singular Value Decomposition for Bioconductor Packages"
+    authors:
+      - given-names: Aaron
+        family-names: Lun
+        orcid: "https://orcid.org/0000-0002-3564-4813"
+    doi: "10.18129/B9.bioc.BiocSingular"
+    url: "https://bioconductor.org/packages/BiocSingular"
